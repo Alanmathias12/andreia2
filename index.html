@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uma noite no Amsterdam</title>
+<meta name="description" content="Uma surpresa feita só para você.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div class="music">
+  <button id="btnMusica" aria-label="Ativar música" title="Música">♪ <span>Música</span></button>
+  <input id="vol" type="range" min="0" max="100" value="40" aria-label="Volume">
+</div>
+
+<main>
+<!-- 1 -->
+<section id="inicio" class="tela">
+  <p class="cursiva grande rev">Algumas noites são especiais.</p>
+  <p class="cursiva grande rev d1">Não pelo lugar...</p>
+  <p class="cursiva grande rev d2">mas por quem aparece nele.</p>
+  <p class="sub rev d3">Amsterdam. Uma noite inesperada. Um olhar que despertou curiosidade.</p>
+  <button class="btn rev d4" data-go="encontro">Descubra o que ficou daquela noite ❤️</button>
+</section>
+
+<!-- 2 -->
+<section id="encontro" class="tela">
+  <h2 class="rev">Aquele encontro</h2>
+  <div class="luzes rev" aria-hidden="true"><i></i><i></i></div>
+  <p class="texto rev">Eu não estava esperando encontrar alguém que despertasse minha atenção daquela maneira.</p>
+  <p class="texto rev d1">Mas naquela noite, no Amsterdam, entre conversas, luzes e momentos, nossos olhares se encontraram.</p>
+  <p class="cursiva rev d2">E confesso... teve algo diferente.</p>
+</section>
+
+<!-- 3 -->
+<section id="quimica" class="tela">
+  <h2 class="rev">A química</h2>
+  <p class="destaque rev">Não sei explicar exatamente o que aconteceu naquele momento...</p>
+  <p class="cursiva grande rev d1">Mas sei que a química bateu.</p>
+  <button class="btn rev d2" id="btnQuimica">Você também sentiu? ✨</button>
+  <div class="revelar" id="msgQuimica">
+    <p>Talvez tenha sido apenas um olhar.<br>Talvez tenha sido o início de algo que ainda nem sabemos explicar.<br>Mas eu gostei da sensação.</p>
+  </div>
+</section>
+
+<!-- 4 -->
+<section id="atencao" class="tela">
+  <h2 class="rev">O que chamou minha atenção em você</h2>
+  <p class="sub rev">Toque em cada card</p>
+  <div class="cards">
+    <button class="card rev" aria-expanded="false"><b>Seu olhar</b><span>Foi aquele olhar que despertou minha curiosidade. Às vezes, um olhar diz muito mais do que uma conversa inteira.</span></button>
+    <button class="card rev d1" aria-expanded="false"><b>Seu sorriso</b><span>Seu jeito simpático deixou tudo mais leve. Você tem uma presença que não passa despercebida.</span></button>
+    <button class="card rev d2" aria-expanded="false"><b>Sua beleza</b><span>Você é uma mulher linda, daquelas que chamam atenção sem precisar fazer esforço.</span></button>
+    <button class="card rev d3" aria-expanded="false"><b>Seu jeito</b><span>Mais do que sua beleza, foi sua energia e seu jeito que me fizeram querer saber mais sobre você.</span></button>
+  </div>
+</section>
+
+<!-- 5 -->
+<section id="foto" class="tela">
+  <h2 class="rev">Uma foto nossa</h2>
+  <figure class="moldura rev">
+    <img src="foto.jpg" alt="Nós dois, juntos" loading="lazy">
+  </figure>
+  <p class="cursiva rev d1">Um registro de uma noite que talvez mereça outros capítulos.</p>
+</section>
+
+<!-- 6 -->
+<section id="confissao" class="tela vinho">
+  <h2 class="rev">Uma pequena confissão</h2>
+  <div class="carta">
+    <p class="cursiva rev">Vou confessar uma coisa...</p>
+    <p class="texto rev">Desde aquela noite, fiquei pensando em você.</p>
+    <p class="texto rev">Não sei o que o destino reserva, e nem quero apressar as coisas.</p>
+    <p class="texto rev">Mas seria uma pena deixar uma química tão bonita virar apenas uma lembrança de uma noite no Amsterdam.</p>
+    <p class="texto rev">Eu gostaria de te conhecer melhor.<br>Descobrir seu jeito, suas histórias, seu sorriso e tudo aquilo que ainda não tive a oportunidade de conhecer.</p>
+  </div>
+</section>
+
+<!-- 7 -->
+<section id="pergunta" class="tela">
+  <p class="cursiva grande rev">E se aquela troca de olhares não tiver sido por acaso?</p>
+  <div class="botoes rev d1">
+    <button class="btn" data-resp="a">Vamos descobrir ❤️</button>
+    <button class="btn ghost" data-resp="b">Quem sabe... 😉</button>
+  </div>
+  <div class="revelar" id="respA"><p>Então vamos deixar a vida escrever o próximo capítulo. Que tal um novo encontro, dessa vez com mais conversa, risadas e a oportunidade de nos conhecermos melhor?</p></div>
+  <div class="revelar" id="respB"><p>Eu gosto de mistérios... e confesso que gostaria de descobrir o que existe por trás desse seu sorriso. 😉</p></div>
+</section>
+
+<!-- 8 -->
+<section id="convite" class="tela">
+  <p class="cursiva grande rev">Nosso primeiro encontro aconteceu por acaso.<br>Que tal deixar o próximo acontecer de propósito?</p>
+  <button class="btn rev d1" id="btnConvite">Quero te convidar para sair ❤️</button>
+  <div class="revelar" id="msgConvite">
+    <p>Quero te convidar para um encontro comigo.<br>Sem pressa, sem expectativas exageradas...<br>Apenas duas pessoas, uma boa conversa, risadas e a chance de descobrir se aquela química pode se transformar em algo ainda mais bonito.</p>
+    <a class="btn zap" id="btnZap" href="#" target="_blank" rel="noopener">Responder no WhatsApp</a>
+  </div>
+</section>
+
+<!-- 9 -->
+<section id="final" class="tela">
+  <p class="cursiva enorme rev">Às vezes, as histórias mais bonitas começam com um simples olhar.</p>
+  <p class="destaque rev d1">Quem sabe essa seja apenas a primeira página da nossa história...</p>
+  <p class="assin rev d2">Com carinho, aquele que teve a sorte de cruzar seu olhar no Amsterdam. ❤️</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
